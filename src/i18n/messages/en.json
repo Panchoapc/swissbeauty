@@ -3,6 +3,10 @@
     "title": "SwissBeauty",
     "description": "Premium cotton products by CGA Chile"
   },
+  "nav": {
+    "products": "Products",
+    "about": "About"
+  },
   "products": {
     "petalos80": {
       "name": "Makeup remover cotton pads",

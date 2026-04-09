@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand: #8b1d6f;
+  --color-brand-dark: #6b1455;
+  --color-navy: #1a2857;
+  --color-teal: #5ba090;
+}
+
 @theme inline {
   --font-sans: var(--font-geist-sans);
 }

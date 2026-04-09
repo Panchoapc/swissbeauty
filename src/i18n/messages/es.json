@@ -3,6 +3,10 @@
     "title": "SwissBeauty",
     "description": "Productos premium de algodón por CGA Chile"
   },
+  "nav": {
+    "products": "Productos",
+    "about": "Nosotros"
+  },
   "products": {
     "petalos80": {
       "name": "Pétalos desmaquillantes",
