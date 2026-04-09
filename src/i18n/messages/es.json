@@ -13,6 +13,10 @@
     "description": "Productos de algodón de alta calidad fabricados en Chile para el cuidado diario de tu piel.",
     "cta": "Ver productos"
   },
+  "productsSection": {
+    "title": "Nuestros productos",
+    "subtitle": "Calidad premium en cada detalle"
+  },
   "products": {
     "petalos80": {
       "name": "Pétalos desmaquillantes",

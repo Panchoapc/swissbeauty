@@ -13,6 +13,10 @@
     "description": "High-quality cotton products made in Chile for your daily skincare routine.",
     "cta": "View products"
   },
+  "productsSection": {
+    "title": "Our products",
+    "subtitle": "Premium quality in every detail"
+  },
   "products": {
     "petalos80": {
       "name": "Makeup remover cotton pads",

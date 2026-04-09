@@ -36,7 +36,7 @@ export default function Hero() {
               width={420}
               height={420}
               priority
-              className="relative object-contain drop-shadow-2xl"
+              className="relative object-contain drop-shadow-2xl mix-blend-multiply"
             />
           </div>
         </div>
