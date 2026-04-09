@@ -2,5 +2,17 @@
   "metadata": {
     "title": "SwissBeauty",
     "description": "Premium cotton products by CGA Chile"
+  },
+  "products": {
+    "petalos80": {
+      "name": "Makeup remover cotton pads",
+      "subtitle": "80 units",
+      "description": "Multi-care cotton pads. High-quality padded interwoven layers. Multi-purpose round cotton pads.",
+      "features": [
+        "High-quality padded interwoven layers",
+        "Multi-purpose round cotton pads",
+        "Multi-care formula"
+      ]
+    }
   }
 }

@@ -2,5 +2,17 @@
   "metadata": {
     "title": "SwissBeauty",
     "description": "Productos premium de algodón por CGA Chile"
+  },
+  "products": {
+    "petalos80": {
+      "name": "Pétalos desmaquillantes",
+      "subtitle": "80 unidades",
+      "description": "Pétalos de algodón multi cuidado. Capas entretejidas acolchadas de alta calidad. Algodones redondos multiuso.",
+      "features": [
+        "Capas entretejidas acolchadas de alta calidad",
+        "Algodones redondos multiuso",
+        "Multi cuidado"
+      ]
+    }
   }
 }
