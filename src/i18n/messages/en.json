@@ -7,6 +7,12 @@
     "products": "Products",
     "about": "About"
   },
+  "hero": {
+    "tagline": "Premium care,",
+    "taglineAccent": "natural softness.",
+    "description": "High-quality cotton products made in Chile for your daily skincare routine.",
+    "cta": "View products"
+  },
   "products": {
     "petalos80": {
       "name": "Makeup remover cotton pads",

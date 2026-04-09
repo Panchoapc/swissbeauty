@@ -7,6 +7,12 @@
     "products": "Productos",
     "about": "Nosotros"
   },
+  "hero": {
+    "tagline": "Cuidado premium,",
+    "taglineAccent": "suavidad natural.",
+    "description": "Productos de algodón de alta calidad fabricados en Chile para el cuidado diario de tu piel.",
+    "cta": "Ver productos"
+  },
   "products": {
     "petalos80": {
       "name": "Pétalos desmaquillantes",
