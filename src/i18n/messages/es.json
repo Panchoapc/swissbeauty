@@ -28,5 +28,33 @@
         "Multi cuidado"
       ]
     }
+  },
+  "about": {
+    "title": "Nuestra marca",
+    "subtitle": "Detrás de cada producto hay una historia de calidad",
+    "description": "SwissBeauty nace desde CGA Chile, una empresa comprometida con la fabricación de productos de algodón de la más alta calidad. Cada pétalo lleva el sello de nuestra dedicación a tu bienestar.",
+    "values": {
+      "quality": {
+        "title": "Alta calidad",
+        "description": "Fabricados con las mejores fibras de algodón bajo estrictos estándares de producción."
+      },
+      "madeInChile": {
+        "title": "Hecho en Chile",
+        "description": "Orgullosamente fabricados en Chile, apoyando la industria y el talento local."
+      },
+      "care": {
+        "title": "Cuidado real",
+        "description": "Diseñados para el cuidado diario de tu piel, con suavidad y eficacia comprobada."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Premium Products",
+    "madeIn": "Fabricado en Chile por CGA Chile",
+    "copyright": "© {year} SwissBeauty. Todos los derechos reservados.",
+    "nav": {
+      "products": "Productos",
+      "about": "Nosotros"
+    }
   }
 }

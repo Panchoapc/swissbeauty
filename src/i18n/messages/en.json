@@ -28,5 +28,33 @@
         "Multi-care formula"
       ]
     }
+  },
+  "about": {
+    "title": "Our brand",
+    "subtitle": "Behind every product is a story of quality",
+    "description": "SwissBeauty was born from CGA Chile, a company committed to manufacturing the highest quality cotton products. Every cotton pad carries the mark of our dedication to your wellbeing.",
+    "values": {
+      "quality": {
+        "title": "High quality",
+        "description": "Made with the finest cotton fibers under strict production standards."
+      },
+      "madeInChile": {
+        "title": "Made in Chile",
+        "description": "Proudly manufactured in Chile, supporting local industry and talent."
+      },
+      "care": {
+        "title": "Real care",
+        "description": "Designed for your daily skincare routine, with proven softness and effectiveness."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Premium Products",
+    "madeIn": "Made in Chile by CGA Chile",
+    "copyright": "© {year} SwissBeauty. All rights reserved.",
+    "nav": {
+      "products": "Products",
+      "about": "About"
+    }
   }
 }
