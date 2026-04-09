@@ -45,7 +45,8 @@ src/
 │       └── page.tsx
 ├── components/
 │   ├── layout/                # Header, Footer, Navigation
-│   └── sections/              # Page sections (Hero, ProductGrid, About, etc.)
+│   ├── sections/              # Page sections (Hero, ProductsSection, AboutSection, etc.)
+│   └── ui/                    # Reusable atomic components (ProductCard, etc.)
 ├── data/
 │   └── products.ts            # Static product data (source of truth)
 ├── i18n/
