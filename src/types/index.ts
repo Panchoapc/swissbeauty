@@ -1,25 +1,20 @@
 export interface ProductDimensions {
-  /** Width in centimeters */
+  /** cm */
   width: number;
-  /** Height in centimeters */
+  /** cm */
   height: number;
-  /** Length in centimeters */
+  /** cm */
   length: number;
-  /** Approximate weight in grams */
+  /** grams */
   weight: number;
 }
 
 export interface Product {
-  /** Unique identifier — used as i18n key in messages/[locale].json under "products" */
+  /** Used as i18n key under messages[locale].products */
   id: string;
-  /** URL-safe slug for routing */
   slug: string;
-  /** Number of units per package */
   unitCount: number;
-  /** EAN-13 barcode */
   ean: string;
-  /** Path to product image relative to /public */
   image: string;
-  /** Physical dimensions of the retail package */
   dimensions: ProductDimensions;
 }

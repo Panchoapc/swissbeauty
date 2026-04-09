@@ -71,6 +71,8 @@ src/
 
 **TypeScript strict** — all props, data structures, and function signatures must be typed. No `any`. Types are defined in `src/types/index.ts` or colocated when component-specific.
 
+**Comments only when non-obvious** — code should be self-explanatory through good naming. Do not comment what the code already says (`imagePath`, `dimensions`, `unitCount` need no explanation). Comments are appropriate when the *why* is not evident, or when a value needs context that a name cannot convey (e.g., units of measurement: `/** Width in centimeters */`).
+
 **English in the repository** — all code, variable names, comments, type names, and file names are in English. Communication between collaborators can be in Spanish, but nothing in the codebase should be in Spanish.
 
 ## i18n
