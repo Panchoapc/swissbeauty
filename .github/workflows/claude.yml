@@ -12,11 +12,6 @@ on:
 
 jobs:
   claude:
-    if: |
-      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'pull_request_review' && contains(github.event.review.body, '@claude')) ||
-      github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -28,3 +23,12 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          direct_prompt: |
+            Review this pull request. Focus on:
+            - Correctness and potential bugs
+            - React and Next.js best practices (App Router)
+            - TypeScript strict compliance (no any, proper types)
+            - DRY principle and reusability
+            - i18n completeness (every key present in both es.json and en.json)
+            - Conventional Commits format in commit messages
+            Be concise and specific. Flag real issues, not nitpicks.
