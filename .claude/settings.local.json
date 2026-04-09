@@ -3,7 +3,8 @@
     "allow": [
       "Bash(gh --version)",
       "WebSearch",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(pnpm type-check:*)"
     ]
   }
 }
