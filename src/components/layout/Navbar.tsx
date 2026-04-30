@@ -16,14 +16,15 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-white border-b border-gray-100">
       <nav className="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
         <Link href="/" className="shrink-0">
-          <Image
-            src="/swissbeauty-logo.png"
-            alt="SwissBeauty"
-            width={120}
-            height={36}
-            priority
-            className="object-contain"
-          />
+          <div className="relative h-12 w-48">
+            <Image
+              src="/swissbeauty-logo.png"
+              alt="SwissBeauty"
+              fill
+              priority
+              className="object-contain object-left"
+            />
+          </div>
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

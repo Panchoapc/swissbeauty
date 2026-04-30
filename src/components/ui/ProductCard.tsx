@@ -12,13 +12,12 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   return (
     <article className="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden flex flex-col">
-      <div className="bg-gray-50 flex items-center justify-center p-10">
+      <div className="relative bg-gray-50 h-52">
         <Image
           src={product.image}
           alt={t(`${product.id}.name`)}
-          width={240}
-          height={240}
-          className="object-contain mix-blend-multiply"
+          fill
+          className="object-contain mix-blend-multiply p-8"
         />
       </div>
 
