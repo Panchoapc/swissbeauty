@@ -23,6 +23,10 @@ export async function generateMetadata({
   return {
     title: t("title"),
     description: t("description"),
+    icons: { apple: "/apple-touch-icon.png" },
+    openGraph: {
+      images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
+    },
   };
 }
 
