@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "title": "SwissBeauty",
+    "description": "Premium cotton products by CGA Chile"
+  },
+  "nav": {
+    "products": "Products",
+    "about": "About"
+  },
+  "hero": {
+    "tagline": "Premium care,",
+    "taglineAccent": "natural softness.",
+    "description": "High-quality cotton products made in Chile for your daily skincare routine.",
+    "cta": "View products",
+    "imageAlt": "SwissBeauty makeup remover cotton pads, 80 units"
+  },
+  "productsSection": {
+    "title": "Our products",
+    "subtitle": "Premium quality in every detail"
+  },
+  "products": {
+    "petalos80": {
+      "name": "Makeup remover cotton pads",
+      "subtitle": "80 units",
+      "description": "Multi-care cotton pads. High-quality padded interwoven layers. Multi-purpose round cotton pads.",
+      "features": [
+        "High-quality padded interwoven layers",
+        "Multi-purpose round cotton pads",
+        "Multi-care formula"
+      ]
+    },
+    "petalos60maxi": {
+      "name": "Maxi makeup remover cotton pads",
+      "subtitle": "60 units",
+      "description": "Maxi-size makeup remover cotton pads. Larger contact surface for more effective cleansing. High-quality padded interwoven layers.",
+      "features": [
+        "Larger maxi format",
+        "Padded interwoven layers",
+        "More effective facial cleansing"
+      ]
+    },
+    "absorbentes60": {
+      "name": "Cotton absorbent pads",
+      "subtitle": "60 units",
+      "description": "High-absorbency cotton pads for personal care. Soft and resilient for daily use.",
+      "features": [
+        "High absorbency",
+        "Soft to the touch",
+        "Ideal for daily use"
+      ]
+    },
+    "copos100": {
+      "name": "Cotton puffs",
+      "subtitle": "100 units",
+      "description": "Soft and fluffy cotton puffs. Ideal for applying and removing facial care products.",
+      "features": [
+        "Soft and fluffy texture",
+        "Multi-purpose",
+        "Ideal for facial care"
+      ]
+    },
+    "cotonito270": {
+      "name": "Cotton swabs",
+      "subtitle": "270 units",
+      "description": "Double-tipped cotton swabs. Precision and softness for ear care and makeup detailing.",
+      "features": [
+        "Double cotton tip",
+        "Sturdy stem",
+        "Soft and precise"
+      ]
+    },
+    "algodon100g": {
+      "name": "Raw cotton",
+      "subtitle": "100 g",
+      "description": "High-purity natural raw cotton. Versatile for multiple personal care and first aid uses.",
+      "features": [
+        "100% natural cotton",
+        "High purity",
+        "Multiple uses"
+      ]
+    }
+  },
+  "about": {
+    "title": "Our brand",
+    "subtitle": "Behind every product is a story of quality",
+    "description": "SwissBeauty was born from CGA Chile, a company committed to manufacturing the highest quality cotton products. Every cotton pad carries the mark of our dedication to your wellbeing.",
+    "values": {
+      "quality": {
+        "title": "High quality",
+        "description": "Made with the finest cotton fibers under strict production standards."
+      },
+      "madeInChile": {
+        "title": "Made in Chile",
+        "description": "Proudly manufactured in Chile, supporting local industry and talent."
+      },
+      "care": {
+        "title": "Real care",
+        "description": "Designed for your daily skincare routine, with proven softness and effectiveness."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Premium Products",
+    "madeIn": "Made in Chile by CGA Chile",
+    "copyright": "© {year} SwissBeauty. All rights reserved.",
+    "nav": {
+      "products": "Products",
+      "about": "About"
+    }
+  }
+}

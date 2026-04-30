@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "title": "SwissBeauty",
+    "description": "Productos premium de algodón por CGA Chile"
+  },
+  "nav": {
+    "products": "Productos",
+    "about": "Nosotros"
+  },
+  "hero": {
+    "tagline": "Cuidado premium,",
+    "taglineAccent": "suavidad natural.",
+    "description": "Productos de algodón de alta calidad fabricados en Chile para el cuidado diario de tu piel.",
+    "cta": "Ver productos",
+    "imageAlt": "Pétalos desmaquillantes SwissBeauty, 80 unidades"
+  },
+  "productsSection": {
+    "title": "Nuestros productos",
+    "subtitle": "Calidad premium en cada detalle"
+  },
+  "products": {
+    "petalos80": {
+      "name": "Pétalos desmaquillantes",
+      "subtitle": "80 unidades",
+      "description": "Pétalos de algodón multi cuidado. Capas entretejidas acolchadas de alta calidad. Algodones redondos multiuso.",
+      "features": [
+        "Capas entretejidas acolchadas de alta calidad",
+        "Algodones redondos multiuso",
+        "Multi cuidado"
+      ]
+    },
+    "petalos60maxi": {
+      "name": "Pétalos desmaquillantes Maxi",
+      "subtitle": "60 unidades",
+      "description": "Pétalos desmaquillantes en formato maxi. Mayor superficie de contacto para una limpieza más eficaz. Capas entretejidas acolchadas de alta calidad.",
+      "features": [
+        "Formato Maxi de mayor tamaño",
+        "Capas entretejidas acolchadas",
+        "Limpieza facial más eficaz"
+      ]
+    },
+    "absorbentes60": {
+      "name": "Absorbentes de algodón",
+      "subtitle": "60 unidades",
+      "description": "Absorbentes de algodón de alta absorbencia para el cuidado personal. Suaves y resistentes para uso diario.",
+      "features": [
+        "Alta absorbencia",
+        "Suaves al tacto",
+        "Ideales para uso diario"
+      ]
+    },
+    "copos100": {
+      "name": "Copos de algodón",
+      "subtitle": "100 unidades",
+      "description": "Copos de algodón suaves y esponjosos. Ideales para aplicar y retirar productos de cuidado facial.",
+      "features": [
+        "Textura suave y esponjosa",
+        "Multiuso",
+        "Ideales para cuidado facial"
+      ]
+    },
+    "cotonito270": {
+      "name": "Cotonitos",
+      "subtitle": "270 unidades",
+      "description": "Cotonitos de algodón con doble cabezal. Precisión y suavidad para el cuidado de oídos y detalles de maquillaje.",
+      "features": [
+        "Doble cabezal de algodón",
+        "Palillo resistente",
+        "Suave y preciso"
+      ]
+    },
+    "algodon100g": {
+      "name": "Algodón en rama",
+      "subtitle": "100 g",
+      "description": "Algodón natural en rama de alta pureza. Versátil para múltiples usos en cuidado personal y primeros auxilios.",
+      "features": [
+        "100% algodón natural",
+        "Alta pureza",
+        "Múltiples usos"
+      ]
+    }
+  },
+  "about": {
+    "title": "Nuestra marca",
+    "subtitle": "Detrás de cada producto hay una historia de calidad",
+    "description": "SwissBeauty nace desde CGA Chile, una empresa comprometida con la fabricación de productos de algodón de la más alta calidad. Cada pétalo lleva el sello de nuestra dedicación a tu bienestar.",
+    "values": {
+      "quality": {
+        "title": "Alta calidad",
+        "description": "Fabricados con las mejores fibras de algodón bajo estrictos estándares de producción."
+      },
+      "madeInChile": {
+        "title": "Hecho en Chile",
+        "description": "Orgullosamente fabricados en Chile, apoyando la industria y el talento local."
+      },
+      "care": {
+        "title": "Cuidado real",
+        "description": "Diseñados para el cuidado diario de tu piel, con suavidad y eficacia comprobada."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Premium Products",
+    "madeIn": "Fabricado en Chile por CGA Chile",
+    "copyright": "© {year} SwissBeauty. Todos los derechos reservados.",
+    "nav": {
+      "products": "Productos",
+      "about": "Nosotros"
+    }
+  }
+}
