@@ -27,6 +27,56 @@
         "Multi-purpose round cotton pads",
         "Multi-care formula"
       ]
+    },
+    "petalos60maxi": {
+      "name": "Maxi makeup remover cotton pads",
+      "subtitle": "60 units",
+      "description": "Maxi-size makeup remover cotton pads. Larger contact surface for more effective cleansing. High-quality padded interwoven layers.",
+      "features": [
+        "Larger maxi format",
+        "Padded interwoven layers",
+        "More effective facial cleansing"
+      ]
+    },
+    "absorbentes60": {
+      "name": "Cotton absorbent pads",
+      "subtitle": "60 units",
+      "description": "High-absorbency cotton pads for personal care. Soft and resilient for daily use.",
+      "features": [
+        "High absorbency",
+        "Soft to the touch",
+        "Ideal for daily use"
+      ]
+    },
+    "copos100": {
+      "name": "Cotton puffs",
+      "subtitle": "100 units",
+      "description": "Soft and fluffy cotton puffs. Ideal for applying and removing facial care products.",
+      "features": [
+        "Soft and fluffy texture",
+        "Multi-purpose",
+        "Ideal for facial care"
+      ]
+    },
+    "cotonito270": {
+      "name": "Cotton swabs",
+      "subtitle": "270 units",
+      "description": "Double-tipped cotton swabs. Precision and softness for ear care and makeup detailing.",
+      "features": [
+        "Double cotton tip",
+        "Sturdy stem",
+        "Soft and precise"
+      ]
+    },
+    "algodon100g": {
+      "name": "Raw cotton",
+      "subtitle": "100 g",
+      "description": "High-purity natural raw cotton. Versatile for multiple personal care and first aid uses.",
+      "features": [
+        "100% natural cotton",
+        "High purity",
+        "Multiple uses"
+      ]
     }
   },
   "about": {

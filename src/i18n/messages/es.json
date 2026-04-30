@@ -27,6 +27,56 @@
         "Algodones redondos multiuso",
         "Multi cuidado"
       ]
+    },
+    "petalos60maxi": {
+      "name": "Pétalos desmaquillantes Maxi",
+      "subtitle": "60 unidades",
+      "description": "Pétalos desmaquillantes en formato maxi. Mayor superficie de contacto para una limpieza más eficaz. Capas entretejidas acolchadas de alta calidad.",
+      "features": [
+        "Formato Maxi de mayor tamaño",
+        "Capas entretejidas acolchadas",
+        "Limpieza facial más eficaz"
+      ]
+    },
+    "absorbentes60": {
+      "name": "Absorbentes de algodón",
+      "subtitle": "60 unidades",
+      "description": "Absorbentes de algodón de alta absorbencia para el cuidado personal. Suaves y resistentes para uso diario.",
+      "features": [
+        "Alta absorbencia",
+        "Suaves al tacto",
+        "Ideales para uso diario"
+      ]
+    },
+    "copos100": {
+      "name": "Copos de algodón",
+      "subtitle": "100 unidades",
+      "description": "Copos de algodón suaves y esponjosos. Ideales para aplicar y retirar productos de cuidado facial.",
+      "features": [
+        "Textura suave y esponjosa",
+        "Multiuso",
+        "Ideales para cuidado facial"
+      ]
+    },
+    "cotonito270": {
+      "name": "Cotonitos",
+      "subtitle": "270 unidades",
+      "description": "Cotonitos de algodón con doble cabezal. Precisión y suavidad para el cuidado de oídos y detalles de maquillaje.",
+      "features": [
+        "Doble cabezal de algodón",
+        "Palillo resistente",
+        "Suave y preciso"
+      ]
+    },
+    "algodon100g": {
+      "name": "Algodón en rama",
+      "subtitle": "100 g",
+      "description": "Algodón natural en rama de alta pureza. Versátil para múltiples usos en cuidado personal y primeros auxilios.",
+      "features": [
+        "100% algodón natural",
+        "Alta pureza",
+        "Múltiples usos"
+      ]
     }
   },
   "about": {
