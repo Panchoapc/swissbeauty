@@ -5,7 +5,7 @@ export default function Hero() {
   const t = useTranslations("hero");
 
   return (
-    <section className="min-h-[calc(100vh-64px)] flex items-center">
+    <section className="min-h-[calc(100vh-var(--navbar-height))] flex items-center">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 w-full grid grid-cols-1 md:grid-cols-2 gap-16 items-center py-20 md:py-0">
 
         {/* Text */}
@@ -32,7 +32,7 @@ export default function Hero() {
             <div className="absolute w-80 h-80 bg-brand/8 rounded-full blur-3xl" />
             <Image
               src="/products/petalos80.png"
-              alt="SwissBeauty — Pétalos desmaquillantes 80 unidades"
+              alt={t("imageAlt")}
               width={420}
               height={420}
               priority

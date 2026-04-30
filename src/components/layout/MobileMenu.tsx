@@ -20,6 +20,7 @@ export default function MobileMenu({ items }: MobileMenuProps) {
       <button
         onClick={() => setIsOpen(!isOpen)}
         aria-label={isOpen ? "Close menu" : "Open menu"}
+        aria-expanded={isOpen}
         className="p-2 text-navy hover:text-brand transition-colors cursor-pointer"
       >
         {isOpen ? (

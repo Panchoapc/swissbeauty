@@ -11,6 +11,10 @@
   --font-sans: var(--font-geist-sans);
 }
 
+:root {
+  --navbar-height: 4rem;
+}
+
 html {
   scroll-behavior: smooth;
 }
