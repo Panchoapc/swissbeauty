@@ -27,18 +27,19 @@ export default function Hero() {
         </div>
 
         {/* Product image */}
-        <div className="flex items-center justify-center">
-          <div className="relative flex items-center justify-center">
-            <div className="absolute w-80 h-80 bg-brand/8 rounded-full blur-3xl" />
-            <Image
-              src="/products/petalos80.png"
-              alt={t("imageAlt")}
-              width={420}
-              height={420}
-              priority
-              className="relative object-contain drop-shadow-2xl mix-blend-multiply"
-            />
-          </div>
+        <div className="relative flex items-center justify-center">
+          <div
+            className="absolute w-72 h-72 rounded-full"
+            style={{ backgroundColor: "#f3e4f0" }}
+          />
+          <Image
+            src="/products/petalos80.png"
+            alt={t("imageAlt")}
+            width={420}
+            height={420}
+            priority
+            className="relative z-10 object-contain drop-shadow-2xl"
+          />
         </div>
 
       </div>
