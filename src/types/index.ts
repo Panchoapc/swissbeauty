@@ -14,7 +14,7 @@ export interface Product {
   id: string;
   slug: string;
   unitCount: number;
-  ean: string;
+  ean?: string;
   image: string;
   dimensions: ProductDimensions;
 }

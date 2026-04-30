@@ -18,7 +18,6 @@ export const products: Product[] = [
     id: "petalos60maxi",
     slug: "petalos-desmaquillantes-maxi-60",
     unitCount: 60,
-    ean: "0000000000000",
     image: "/products/petalos60-maxi.png",
     dimensions: {
       width: 0,
@@ -31,7 +30,6 @@ export const products: Product[] = [
     id: "absorbentes60",
     slug: "absorbentes-60",
     unitCount: 60,
-    ean: "0000000000000",
     image: "/products/absorbentes60.png",
     dimensions: {
       width: 0,
@@ -44,7 +42,6 @@ export const products: Product[] = [
     id: "copos100",
     slug: "copos-100",
     unitCount: 100,
-    ean: "0000000000000",
     image: "/products/copos100.png",
     dimensions: {
       width: 0,
@@ -57,7 +54,6 @@ export const products: Product[] = [
     id: "cotonito270",
     slug: "cotonitos-270",
     unitCount: 270,
-    ean: "0000000000000",
     image: "/products/cotonito270.png",
     dimensions: {
       width: 0,
@@ -70,7 +66,6 @@ export const products: Product[] = [
     id: "algodon100g",
     slug: "algodon-100g",
     unitCount: 100,
-    ean: "0000000000000",
     image: "/products/algodon100g.png",
     dimensions: {
       width: 0,

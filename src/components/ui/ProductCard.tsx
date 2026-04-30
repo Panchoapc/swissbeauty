@@ -8,7 +8,8 @@ interface ProductCardProps {
 
 export default function ProductCard({ product }: ProductCardProps) {
   const t = useTranslations("products");
-  const features = t.raw(`${product.id}.features`) as string[];
+  const rawFeatures = t.raw(`${product.id}.features`);
+  const features = Array.isArray(rawFeatures) ? (rawFeatures as string[]) : [];
 
   return (
     <article className="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden flex flex-col">
